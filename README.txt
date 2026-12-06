@@ -28,10 +28,18 @@ HOW TO RUN (local)
   7. npm run dev
   8. Open http://localhost:3000
 
-DEMO LOGIN (all accounts use password: Password123!)
-  hr@elams.test          HR / Admin  - full access
-  manager@elams.test     Manager     - approvals, reports, payroll
-  employee@elams.test    Employee    - attendance and own leave
+DEMO LOGIN (all accounts use password: Password123! - demo credentials only)
+  HinaRahman@elam.com    HR / Admin  - full access
+  ImranSheikh@elam.com   Manager     - approvals, reports, payroll
+  KhalidKhan@elam.com    Employee    - attendance and own leave
+  JavedAli@elam.com      Employee    - attendance and own leave
+  SaadAhmad@elam.com     Employee    - attendance and own leave
+  SaraAhmed@elam.com     Employee    - attendance and own leave
+
+  Emails follow the FirstNameLastName@elam.com convention. Passwords are
+  stored as bcrypt hashes, never in plain text. The same six accounts are
+  created by prisma/seed.ts; the report lists them in Chapter 5 and
+  Appendix C.1.
 
 HOW TO VERIFY
   cd source

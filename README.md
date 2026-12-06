@@ -17,11 +17,19 @@ Open <http://localhost:3000>.
 
 ### Demo accounts (password: `Password123!`)
 
+These six accounts are created by `npm run db:seed`. Emails follow the
+`FirstNameLastName@elam.com` convention; passwords are stored as bcrypt
+hashes, never in plain text. The credentials are for the local demo only —
+set a real password and `JWT_SECRET` for any deployment.
+
 | Role | Email | What you can do |
 |------|-------|-----------------|
-| Employee | `employee@elams.test` | Attendance, leave requests, balances |
-| Manager | `manager@elams.test` | Approve department leave, reports, payroll |
-| HR | `hr@elams.test` | Manage employees, all approvals, audit, reports |
+| HR | `HinaRahman@elam.com` | Manage employees, all approvals, audit, reports |
+| Manager | `ImranSheikh@elam.com` | Approve department leave, reports, payroll |
+| Employee | `KhalidKhan@elam.com` | Attendance, leave requests, balances |
+| Employee | `JavedAli@elam.com` | Attendance, leave requests, balances |
+| Employee | `SaadAhmad@elam.com` | Attendance, leave requests, balances |
+| Employee | `SaraAhmed@elam.com` | Attendance, leave requests, balances |
 
 ## Scripts
 
